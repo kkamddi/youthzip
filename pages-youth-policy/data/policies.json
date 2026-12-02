@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "sourceName": "온통청년·마이홈·HUG 공식 정책 데이터",
   "sourceUrl": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch",
   "sources": [
@@ -847,7 +847,7 @@
       "regionGroup": "충남",
       "city": "충남",
       "type": "금융",
-      "status": "마감임박",
+      "status": "마감",
       "support": "돌봄이 필요한 청․중장년 및 가족돌봄청년에게 재가돌봄 + 가사를 제공하는 기본서비스와 병원 동행, 심리 지원, 교류증진 등의 특화서비스를 제공",
       "period": "2026-01-01 ~ 2026-12-01",
       "startDate": "2026-01-01",
@@ -15249,7 +15249,7 @@
       "regionGroup": "광주",
       "city": "광주",
       "type": "금융",
-      "status": "마감임박",
+      "status": "마감",
       "support": "경기도 24세 청년에게 분기별 25만원(최대 100만원)을 지역화폐로 지급",
       "period": "2026-11-02 ~ 2026-12-01",
       "startDate": "2026-11-02",
@@ -41298,7 +41298,7 @@
       "regionGroup": "인천",
       "city": "인천",
       "type": "복지",
-      "status": "마감임박",
+      "status": "마감",
       "support": "중소기업 재직청년 대상 대기업, 유관기관 공유가능 자원 연계 제공",
       "period": "2026-11-30 ~ 2026-12-01",
       "startDate": "2026-11-30",
