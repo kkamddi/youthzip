@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "sourceName": "온통청년·마이홈·HUG 공식 정책 데이터",
   "sourceUrl": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch",
   "sources": [
@@ -7,7 +7,7 @@
       "key": "youthcenter",
       "name": "온통청년 청년정책 통합검색",
       "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch",
-      "count": 3997,
+      "count": 3999,
       "status": "ok"
     },
     {
@@ -250,6 +250,25 @@
       "sourceName": "마이홈·공급기관 공식 공고",
       "sourceItemId": "19696",
       "sourceUpdatedAt": "2026-03-16"
+    },
+    {
+      "id": "20261203005400214898",
+      "title": "청년층 자살시도자 치료비 지원",
+      "region": "광주",
+      "regionGroup": "광주",
+      "city": "광주",
+      "type": "복지",
+      "status": "신청중",
+      "support": "청년층 자살시도자에게 자살위기 상담 서비스 제공 및 치료비 지원을 통해 건강한 일상 회복을 지원합니다.",
+      "period": "",
+      "startDate": "",
+      "endDate": "",
+      "age": "만 15세 ~ 만 35세",
+      "income": "무관",
+      "residence": "전남광주통합특별시 목포시,전남광주통합특별시 여수시,전남광주통합특별시 순천시,전남광주통합특별시 나주시,전남광주통합특별시 광양시,전남광주통합특별시 동구,전남광주통합특별시 서구,전남광주통합특별시 남구,전남광주통합특별시 북구,전남광주통합특별시 광산구,전남광주통합특별시 담양군,전남광주통합특별시 곡성군,전남광주통합특별시 구례군,전남광주통합특별시 고흥군,전남광주통합특별시 보성군,전남광주통합특별시 화순군,전남광주통합특별시 장흥군,전남광주통합특별시 강진군,전남광주통합특별시 해남군,전남광주통합특별시 영암군,전남광주통합특별시 무안군,전남광주통합특별시 함평군,전남광주통합특별시 영광군,전남광주통합특별시 장성군,전남광주통합특별시 완도군,전남광주통합특별시 진도군,전남광주통합특별시 신안군",
+      "summary": "청년층 자살시도자에게 자살위기 상담 서비스 제공 및 치료비 지원을 통해 건강한 일상 회복을 지원합니다.",
+      "officialUrl": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261203005400214898",
+      "tistoryUrl": ""
     },
     {
       "id": "20261126005400214897",
@@ -5344,25 +5363,6 @@
       "tistoryUrl": ""
     },
     {
-      "id": "20261029005400214531",
-      "title": "문경시청년센터 운영",
-      "region": "경북",
-      "regionGroup": "경북",
-      "city": "경북",
-      "type": "문화",
-      "status": "신청중",
-      "support": "청년 취·창업 프로그램 운영 및 문화생활 향유기회 제공 등",
-      "period": "",
-      "startDate": "",
-      "endDate": "",
-      "age": "제한없음",
-      "income": "무관",
-      "residence": "경상북도 문경시",
-      "summary": "청년 취·창업 프로그램 운영 및 문화생활 향유기회 제공 등",
-      "officialUrl": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261029005400214531",
-      "tistoryUrl": ""
-    },
-    {
       "id": "20261029005400214530",
       "title": "출산돌봄 토크콘서트",
       "region": "경북",
@@ -5379,6 +5379,25 @@
       "residence": "경상북도 포항시 남구,경상북도 포항시 북구",
       "summary": "출산과 육아에 대한 시민 인식개선, 출산, 돌봄 정책 홍보",
       "officialUrl": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261029005400214530",
+      "tistoryUrl": ""
+    },
+    {
+      "id": "20261029005400214531",
+      "title": "문경시청년센터 운영",
+      "region": "경북",
+      "regionGroup": "경북",
+      "city": "경북",
+      "type": "문화",
+      "status": "신청중",
+      "support": "청년 취·창업 프로그램 운영 및 문화생활 향유기회 제공 등",
+      "period": "",
+      "startDate": "",
+      "endDate": "",
+      "age": "제한없음",
+      "income": "무관",
+      "residence": "경상북도 문경시",
+      "summary": "청년 취·창업 프로그램 운영 및 문화생활 향유기회 제공 등",
+      "officialUrl": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261029005400214531",
       "tistoryUrl": ""
     },
     {
@@ -20697,7 +20716,7 @@
     },
     {
       "id": "20260928005400113620",
-      "title": "직무능력은행제",
+      "title": "직무능력 은행제",
       "region": "서울",
       "regionGroup": "서울",
       "city": "서울",
@@ -31580,6 +31599,25 @@
       "residence": "충청남도 공주시",
       "summary": "공주시 거주 만18~45세 구직자로 충남,세종,대전 소재기업(공공기관 등)의 면접에 실제 응시한 자에 대하여 면접비 지원",
       "officialUrl": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260430005400212981",
+      "tistoryUrl": ""
+    },
+    {
+      "id": "20260430005400212980",
+      "title": "천안청년포털 다모아 운영",
+      "region": "충남",
+      "regionGroup": "충남",
+      "city": "충남",
+      "type": "정책인프라구축",
+      "status": "신청중",
+      "support": "지역 청년들에게 필요한 정책정보를 전문적으로 제공하는 포털을 운영하는 사업",
+      "period": "",
+      "startDate": "",
+      "endDate": "",
+      "age": "제한없음",
+      "income": "무관",
+      "residence": "충청남도 천안시",
+      "summary": "지역 청년들에게 필요한 정책정보를 전문적으로 제공하는 포털을 운영하는 사업",
+      "officialUrl": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260430005400212980",
       "tistoryUrl": ""
     },
     {
