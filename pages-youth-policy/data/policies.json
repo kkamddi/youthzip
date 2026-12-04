@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "sourceName": "온통청년·마이홈·HUG 공식 정책 데이터",
   "sourceUrl": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch",
   "sources": [
@@ -7,7 +7,7 @@
       "key": "youthcenter",
       "name": "온통청년 청년정책 통합검색",
       "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch",
-      "count": 3999,
+      "count": 4000,
       "status": "ok"
     },
     {
@@ -250,6 +250,25 @@
       "sourceName": "마이홈·공급기관 공식 공고",
       "sourceItemId": "19696",
       "sourceUpdatedAt": "2026-03-16"
+    },
+    {
+      "id": "20261204005400214901",
+      "title": "보령형 지역주도형 청년일자리사업",
+      "region": "충남",
+      "regionGroup": "충남",
+      "city": "충남",
+      "type": "취업",
+      "status": "마감",
+      "support": "청년 일자리 창출 및 기업 성장 지원을 위한 인건비 지원 및 장기근속 유도",
+      "period": "2026-01-19 ~ 2026-02-09",
+      "startDate": "2026-01-19",
+      "endDate": "2026-02-09",
+      "age": "만 19세 ~ 만 45세",
+      "income": "무관",
+      "residence": "충청남도 보령시",
+      "summary": "청년 일자리 창출 및 기업 성장 지원을 위한 인건비 지원 및 장기근속 유도",
+      "officialUrl": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261204005400214901",
+      "tistoryUrl": ""
     },
     {
       "id": "20261203005400214898",
@@ -20716,7 +20735,7 @@
     },
     {
       "id": "20260928005400113620",
-      "title": "직무능력 은행제",
+      "title": "직무능력은행제",
       "region": "서울",
       "regionGroup": "서울",
       "city": "서울",
